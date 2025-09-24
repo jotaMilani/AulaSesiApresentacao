@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev App</title>
+</head>
+<!-- body o corpo do texto -->
+<body class="align-items-center d-flex flex-column justify-content-center mt-2 gap-2">
+
+    <h1>Meu Primeiro Site</h1>   <!-- titulo -->
+
+    <img src="umzezaoae.jpg" class="rounded-circle" id="img" alt="">  <!-- img perfil -->
+
+    <h3>Contador</h3> <!-- contador -->
+    <div class="d-flex gap-2 justify-content-center align-items-center">
+        <button class="btnCor py-1 rounded-5 border-0 px-2" onclick="decrementar()"><i class="bi bi-dash-lg"></i></button>
+        <span id="contador" class="fs-3">0</span>
+        <button class="btnCor py-1 rounded-5 border-0 px-2" onclick="incrementar()"><i class="bi bi-plus-lg"></i></button>
+    </div>
+
+    <div class="d-flex gap-2 justify-content-center align-items-center"> <!-- botoes dark light / insta -->
+        <button class="btnCor py-1 rounded-5 border-0 px-2" onclick=toggleTheme()><i id="icon" class="bi bi-moon"></i></button>
+        <a class="LinkA" href="https://www.instagram.com/silvxx.04" target="_blank"><i class="bi bi-instagram "></i></a>
+    </div>
+    <div>Feito com ❤️ por arthur</div>
+</body>
+<!-- links e scripts para conexão das pastas -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<link rel="stylesheet" href="style.css" />
+<link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.13.1/font/bootstrap-icons.min.css"
+    integrity="sha512-t7Few9xlddEmgd3oKZQahkNI4dS6l80+eGEzFQiqtyVYdvcSG2D3Iub77R20BdotfRPA9caaRkg1tyaJiPmO0g=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+  <script src="./script.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.min.js" integrity="sha512-nKXmKvJyiGQy343jatQlzDprflyB5c+tKCzGP3Uq67v+lmzfnZUi/ZT+fc6ITZfSC5HhaBKUIvr/nTLCV+7F+Q==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</html>

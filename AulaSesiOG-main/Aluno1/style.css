@@ -1,0 +1,30 @@
+body{
+    font-family:'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+.btnCor{
+    background: var(--bg-Toggle);
+}
+.btnCor i {
+    color: #d3d1d1;
+}
+
+.LinkA i{ 
+    color: var(--text-color);
+}
+
+:root{
+    --bg-color: #8fc9d1;
+    --text-color: #333;
+    --bg-Toggle: #506ef1;
+}
+
+.dark{
+    --bg-color: #312d2d;
+    --text-color: #d3d1d1;
+    --bg-Toggle: #5b00d3;
+}   
